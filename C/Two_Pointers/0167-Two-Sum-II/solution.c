@@ -1,3 +1,4 @@
+#include <stdio.h>
 int* twoSum(int* numbers, int numbersSize, int target, int* returnSize) {
 
     int* result = malloc(2 * sizeof(int));
