@@ -29,6 +29,8 @@ leetcode_solutions/
        ├── 0075-Sort-Colors/
        ├── 0167-Two-Sum-II/
        └── 0283-Move-Zeroes/
+   ├── Stack/
+   │   └── 0020-Valid-Parantheses/
 
 
 
@@ -60,6 +62,7 @@ Auto-generated from the folder structure — run `python3 generate_readme_table.
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Two Pointers |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two Pointers |
 | 26 | [Remove Duplicates From Sorted Array]((https://leetcode.com/problems/remove-duplicates-from-sorted-array/)/) | Two Pointers |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack |
 <!-- PROBLEMS_TABLE_END -->
 
 ## Running a Solution
