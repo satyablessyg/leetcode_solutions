@@ -9,28 +9,32 @@ Solutions are organized by topic, then by problem (numbered and named to match L
 ```
 leetcode_solutions/
 │
-├── C/
-   ├── Arrays/
-   │   ├── 0001-Two-Sum/
-   │   ├── 0128-Longest-Consecutive-Sequence/
-   │   ├── 0169-Majority-Element/
-   │   ├── 0217-Contains-Duplicate/
-   │   ├── 0238-Product-of-Array-Except-Self/
-   │   └── 1464-Maximum_Product_of_Two_Elements_in_an_Array/
-   │
-   ├── Strings/
-   │   └── 0242-Valid-Anagram/
-   │
-   └── Two_Pointers/
-       ├── 0011-Container-With-Most-Water/
-       ├── 0015-3Sum/
-       └── 0026-Remove Duplicates From Sorted Array/
-       ├── 0042-Trapping-Rain-Water/
-       ├── 0075-Sort-Colors/
-       ├── 0167-Two-Sum-II/
-       └── 0283-Move-Zeroes/
-   ├── Stack/
-   │   └── 0020-Valid-Parantheses/
+└── C/
+    │
+    ├── Arrays/
+    │   ├── 0001-Two-Sum/
+    │   ├── 0128-Longest-Consecutive-Sequence/
+    │   ├── 0169-Majority-Element/
+    │   ├── 0217-Contains-Duplicate/
+    │   ├── 0238-Product-of-Array-Except-Self/
+    │   └── 1464-Maximum_Product_of_Two_Elements_in_an_Array/
+    │
+    ├── Strings/
+    │   ├── 0125-Valid-Palindrome/
+    │   └── 0242-Valid-Anagram/
+    │
+    ├── Two_Pointers/
+    │   ├── 0011-Container-With-Most-Water/
+    │   ├── 0015-3Sum/
+    │   ├── 0026-Remove-Duplicates-from-Sorted-Array/
+    │   ├── 0042-Trapping-Rain-Water/
+    │   ├── 0075-Sort-Colors/
+    │   ├── 0167-Two-Sum-II/
+    │   └── 0283-Move-Zeroes/
+    │
+    └── Stack/
+        ├── 0020-Valid-Parentheses/
+        └── 0155-Min-Stack/
 
 
 
@@ -40,8 +44,6 @@ leetcode_solutions/
 Each problem folder contains a single `solution.c` file with a working solution, including a `main()` for a few that reads input and calls the solution function so it can be compiled and run standalone.
 
 ## Problems Solved
-
-Auto-generated from the folder structure — run `python3 generate_readme_table.py` after adding a new solution to refresh this table.
 
 <!-- PROBLEMS_TABLE_START -->
 | # | Problem | Topic |
@@ -63,6 +65,7 @@ Auto-generated from the folder structure — run `python3 generate_readme_table.
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two Pointers |
 | 26 | [Remove Duplicates From Sorted Array]((https://leetcode.com/problems/remove-duplicates-from-sorted-array/)/) | Two Pointers |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack |
+| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Stack |
 <!-- PROBLEMS_TABLE_END -->
 
 ## Running a Solution
