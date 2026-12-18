@@ -1,3 +1,6 @@
+#include<stdio.h>
+#include<stdbool.h>
+
 void string(const char *s, char *dest) {
     int j = 0; 
     for (int i = 0; s[i] != '\0'; i++) {
