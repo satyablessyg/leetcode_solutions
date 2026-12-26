@@ -1,50 +1,34 @@
-# LeetCode Solutions (C)
+# LeetCode Solutions (C & Python)
 
-My solutions to [LeetCode](https://leetcode.com/) problems, written in C. This repo is where I track my problem-solving practice as I build up my DSA fundamentals.
+My solutions to [LeetCode](https://leetcode.com/) problems, written in **C and Python**. This repository tracks my problem-solving practice as I build my Data Structures and Algorithms (DSA) fundamentals.
 
-## Structure
+## Repository Structure
 
-Solutions are organized by topic, then by problem (numbered and named to match LeetCode):
+Solutions are organized by programming language, then by topic and problem. Problem folders are numbered and named to match LeetCode.
 
-```
+```text
 leetcode_solutions/
 │
-└── C/
-    │
-    ├── Arrays/
-    │   ├── 0001-Two-Sum/
-    │   ├── 0128-Longest-Consecutive-Sequence/
-    │   ├── 0169-Majority-Element/
-    │   ├── 0217-Contains-Duplicate/
-    │   ├── 0238-Product-of-Array-Except-Self/
-    │   └── 1464-Maximum_Product_of_Two_Elements_in_an_Array/
-    │
-    ├── Strings/
-    │   ├── 0125-Valid-Palindrome/
-    │   └── 0242-Valid-Anagram/
-    │
-    ├── Two_Pointers/
-    │   ├── 0011-Container-With-Most-Water/
-    │   ├── 0015-3Sum/
-    │   ├── 0026-Remove-Duplicates-from-Sorted-Array/
-    │   ├── 0042-Trapping-Rain-Water/
-    │   ├── 0075-Sort-Colors/
-    │   ├── 0167-Two-Sum-II/
-    │   └── 0283-Move-Zeroes/
-    │
-    └── Stack/
-        ├── 0020-Valid-Parentheses/
-        └── 0155-Min-Stack/
-        └── 0739-Daily-Temperatures/
-
-
-
-
+├── C/
+│   ├── Arrays/
+│   ├── Strings/
+│   ├── Two_Pointers/
+│   └── Stack/
+│
+├── Python/
+│   └── Arrays/
+│       └── 0001-Two-Sum/
+│           └── solution.py
+│
+└── README.md
 ```
 
-Each problem folder contains a single `solution.c` file with a working solution, including a `main()` for a few that reads input and calls the solution function so it can be compiled and run standalone.
+Each problem has its own folder containing the solution file for that language.
 
-## Problems Solved
+- C solutions use `solution.c`.
+- Python solutions use `solution.py`.
+
+## C – Problems Solved
 
 <!-- PROBLEMS_TABLE_START -->
 | # | Problem | Topic |
@@ -72,15 +56,31 @@ Each problem folder contains a single `solution.c` file with a working solution,
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Stack |
 <!-- PROBLEMS_TABLE_END -->
 
-## Running a Solution
+## Python – Problems Solved
 
-Each solution is self-contained. Compile and run any file directly, e.g.:
+| # | Problem | Topic |
+|---|---------|-------|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Arrays |
+
+## Running a C Solution
+
+Compile and run a solution using GCC:
 
 ```bash
 gcc C/Arrays/0001-Two-Sum/solution.c -o two_sum
 ./two_sum
 ```
 
+## Running a Python Solution
+
+Run a Python solution directly:
+
+```bash
+python Python/Arrays/0001-Two-Sum/solution.py
+```
+
 ## About
 
-I'm a second-year CSE student using this repo to build consistent DSA practice. More problems will be added as I go.
+I'm a second-year CSE student using this repository to build consistent DSA practice and improve my problem-solving skills in C and Python.
+
+More solutions and programming languages will be added as I continue learning.
