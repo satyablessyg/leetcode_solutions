@@ -35,6 +35,7 @@ leetcode_solutions/
     └── Stack/
         ├── 0020-Valid-Parentheses/
         └── 0155-Min-Stack/
+        └── 0739-Daily-Temperatures/
 
 
 
@@ -49,23 +50,26 @@ Each problem folder contains a single `solution.c` file with a working solution,
 | # | Problem | Topic |
 |---|---------|-------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Arrays |
-| 15 | [3Sum](https://leetcode.com/problems/3Sum/) | Two Pointers |
-| 36 | [Valid Sudoko](https://leetcode.com/problems/valid-sudoko/) | Arrays |
-| 49 | [Group Anagram](https://leetcode.com/problems/group-anagram/) | Arrays |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Arrays |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Arrays |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Arrays |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Arrays |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Arrays |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Arrays |
+| 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Arrays |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Strings |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings |
-| 347 | [Top k Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Arrays |
-| 347 | [Maximum Product of Two Elemnts in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Arrays |
-| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two Pointers |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Two Pointers |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Two Pointers |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Two Pointers |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Two Pointers |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Two Pointers |
-| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Two Pointers |
-| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two Pointers |
-| 26 | [Remove Duplicates From Sorted Array]((https://leetcode.com/problems/remove-duplicates-from-sorted-array/)/) | Two Pointers |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Stack |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Stack |
 <!-- PROBLEMS_TABLE_END -->
 
 ## Running a Solution
