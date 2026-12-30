@@ -149,12 +149,3 @@ This repository represents my continuous learning journey. Every solution is ano
 
 **Learn • Practice • Improve • Repeat**
 
----
-
-<p align="center">
-  ⭐ If you find this repository useful, feel free to explore and follow my coding journey!
-</p>
-
-<p align="center">
-  <b>Consistency is the key to mastery. 🚀</b>
-</p>
