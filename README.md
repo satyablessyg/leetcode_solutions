@@ -1,10 +1,40 @@
-# LeetCode Solutions (C & Python)
+# 🚀 LeetCode Solutions
 
-My solutions to [LeetCode](https://leetcode.com/) problems, written in **C and Python**. This repository tracks my problem-solving practice as I build my Data Structures and Algorithms (DSA) fundamentals.
+### Building Strong DSA Fundamentals — One Problem at a Time
 
-## Repository Structure
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c" />
+  <img src="https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+</p>
 
-Solutions are organized by programming language, then by topic and problem. Problem folders are numbered and named to match LeetCode.
+Welcome to my **LeetCode Solutions Repository!**
+
+This repository contains my solutions to Data Structures and Algorithms (DSA) problems, implemented in **C and Python**. I use this space to track my coding journey, strengthen problem-solving skills, and build a strong foundation in computer science.
+
+---
+
+## 📊 My Progress
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C_Solutions-21-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python_Solutions-3-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Total_Solutions-24-success?style=for-the-badge" />
+</p>
+
+| Metric | Progress |
+|:---|:---:|
+| 💻 Programming Languages | 2 |
+| 🔵 C Solutions | 21 |
+| 🐍 Python Solutions | 3 |
+| 🎯 Total Problems Solved | **24** |
+
+---
+
+## 📁 Repository Structure
+
+Solutions are organized by programming language, topic, and problem number. Each problem has its own folder.
 
 ```text
 leetcode_solutions/
@@ -17,22 +47,25 @@ leetcode_solutions/
 │
 ├── Python/
 │   └── Arrays/
-│       └── 0001-Two-Sum/
+│       ├── 0001-Two-Sum/
+│       │   └── solution.py
+│       ├── 0217-Contains-Duplicate/
+│       │   └── solution.py
+│       └── 0347-Top-K-Frequent-Elements/
 │           └── solution.py
 │
 └── README.md
 ```
 
-Each problem has its own folder containing the solution file for that language.
+- C solutions are stored in `solution.c`.
+- Python solutions are stored in `solution.py`.
 
-- C solutions use `solution.c`.
-- Python solutions use `solution.py`.
+---
 
-## C – Problems Solved
+## 🔵 C — Problems Solved
 
-<!-- PROBLEMS_TABLE_START -->
 | # | Problem | Topic |
-|---|---------|-------|
+|---:|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Arrays |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Arrays |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Arrays |
@@ -54,33 +87,74 @@ Each problem has its own folder containing the solution file for that language.
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Stack |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Stack |
-<!-- PROBLEMS_TABLE_END -->
 
-## Python – Problems Solved
+---
+
+## 🐍 Python — Problems Solved
 
 | # | Problem | Topic |
-|---|---------|-------|
+|---:|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Arrays |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Arrays |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Arrays |
 
-## Running a C Solution
+---
 
-Compile and run a solution using GCC:
+## 🛠️ Technologies & Tools
+
+| Technology | Purpose |
+|---|---|
+| C | Core programming and DSA |
+| Python | Problem-solving and algorithms |
+| Git | Version control |
+| GitHub | Code hosting and progress tracking |
+| VS Code | Development environment |
+| LeetCode | Coding practice |
+
+---
+
+## ▶️ How to Run Solutions
+
+### Compile and run a C solution
 
 ```bash
 gcc C/Arrays/0001-Two-Sum/solution.c -o two_sum
 ./two_sum
 ```
 
-## Running a Python Solution
-
-Run a Python solution directly:
+### Run a Python solution
 
 ```bash
 python Python/Arrays/0001-Two-Sum/solution.py
 ```
 
-## About
+---
 
-I'm a second-year CSE student using this repository to build consistent DSA practice and improve my problem-solving skills in C and Python.
+## 🎯 My Learning Goals
 
-More solutions and programming languages will be added as I continue learning.
+- Strengthen Data Structures and Algorithms fundamentals.
+- Improve logical thinking and problem-solving abilities.
+- Practice writing clean and efficient code.
+- Understand time and space complexity.
+- Solve problems consistently.
+- Improve proficiency in C and Python.
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **second-year Computer Science and Engineering (CSE) student** passionate about programming and problem-solving.
+
+This repository represents my continuous learning journey. Every solution is another step toward becoming a better programmer.
+
+**Learn • Practice • Improve • Repeat**
+
+---
+
+<p align="center">
+  ⭐ If you find this repository useful, feel free to explore and follow my coding journey!
+</p>
+
+<p align="center">
+  <b>Consistency is the key to mastery. 🚀</b>
+</p>
